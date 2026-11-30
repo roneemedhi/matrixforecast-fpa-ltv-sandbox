@@ -2,7 +2,7 @@
 
 > **Corporate FP&A financial modeling, cohort retention, and LTV analytics sandbox.**
 
-🚀 **Live Interactive Demo:** [Launch App]([https://omnicatalog-multi-ve-7rqk.bolt.host](https://matrixforecast-finan-9h5p.bolt.host))  
+🚀 **Live Interactive Demo:** [Launch App](https://matrixforecast-finan-9h5p.bolt.host)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Overview
