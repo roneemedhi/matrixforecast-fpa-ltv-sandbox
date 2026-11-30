@@ -2,7 +2,8 @@
 
 > **Corporate FP&A financial modeling, cohort retention, and LTV analytics sandbox.**
 
-🔗 **Live Portfolio & Sandboxes:** [productbyronee.me](https://productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App]([https://omnicatalog-multi-ve-7rqk.bolt.host](https://matrixforecast-finan-9h5p.bolt.host))  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Overview
 **MatrixForecast** bridges product strategy and corporate finance—giving product leaders and CFOs an interactive sandbox to stress-test Customer Lifetime Value (LTV), CAC payback periods, burn multiples, and cohort revenue projections.
